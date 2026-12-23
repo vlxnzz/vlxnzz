@@ -1,1 +1,1 @@
-<img src="assets/capa.svg" alt="VL" width="100%" />
+<img src="assets/vl-gengar.svg" alt="VL" width="100%" />
