@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 520" width="1280" height="520" role="img" aria-label="VL">
+<defs>
+  <radialGradient id="fundo" cx="71%" cy="42%" r="75%"><stop offset="0" stop-color="#2b0f52"/><stop offset=".45" stop-color="#12071f"/><stop offset="1" stop-color="#060309"/></radialGradient>
+  <linearGradient id="corpo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#160a28"/><stop offset=".6" stop-color="#0a0512"/><stop offset="1" stop-color="#060309"/></linearGradient>
+  <linearGradient id="borda" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b46e8"/><stop offset=".55" stop-color="#4c1d95" stop-opacity=".7"/><stop offset="1" stop-color="#4c1d95" stop-opacity="0"/></linearGradient>
+  <linearGradient id="olho" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5e0718"/><stop offset=".6" stop-color="#d0102f"/><stop offset="1" stop-color="#ff3b46"/></linearGradient>
+  <linearGradient id="dente" gradientUnits="userSpaceOnUse" x1="662" y1="0" x2="1148" y2="0"><stop offset="0" stop-color="#2c1650"/><stop offset=".3" stop-color="#8f74bd"/><stop offset=".5" stop-color="#c9b8e6"/><stop offset=".7" stop-color="#8f74bd"/><stop offset="1" stop-color="#2c1650"/></linearGradient>
+  <linearGradient id="lamina" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6dcf5"/><stop offset=".5" stop-color="#a274e6"/><stop offset="1" stop-color="#4a1a94"/></linearGradient>
+  <linearGradient id="chao" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#060309" stop-opacity="0"/><stop offset="1" stop-color="#060309"/></linearGradient>
+  <filter id="b6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="b14" x="-60%" y="-90%" width="220%" height="280%"><feGaussianBlur stdDeviation="15"/></filter>
+  <filter id="b40" filterUnits="userSpaceOnUse" x="-300" y="250" width="1900" height="500"><feGaussianBlur stdDeviation="38"/></filter>
+  <clipPath id="moldura"><rect width="1280" height="520" rx="6"/></clipPath>
+  <clipPath id="boca"><path d="M662 312 Q905 432 1148 312 C1080 535 730 535 662 312 Z"/></clipPath>
+</defs>
+<style>
+  @keyframes respira { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-5px) } }
+  @keyframes brasa { 0%,100% { opacity: .5 } 50% { opacity: .95 } }
+  @keyframes abre { 0%,90%,100% { transform: scaleY(1) } 94% { transform: scaleY(.06) } }
+  @keyframes nevoa { from { transform: translateX(-70px) } to { transform: translateX(70px) } }
+  .vulto { animation: respira 7s ease-in-out infinite }
+  .brasa { animation: brasa 4.5s ease-in-out infinite }
+  .olhos { animation: abre 9s ease-in-out infinite; transform-origin: 905px 250px }
+  .n1 { animation: nevoa 16s ease-in-out infinite alternate }
+  .n2 { animation: nevoa 23s ease-in-out infinite alternate-reverse }
+  @media (prefers-reduced-motion: reduce) { .vulto,.brasa,.olhos,.n1,.n2 { animation: none } }
+</style>
+<g clip-path="url(#moldura)">
+  <rect width="1280" height="520" fill="url(#fundo)"/>
+  <g class="vulto">
+    <path d="M528 540 L588 442 L500 404 L604 352 L536 290 L634 262 Q664 190 604 22 Q716 58 786 118 L796 58 L846 106 L872 30 L905 100 L938 30 L964 106 L1014 58 L1024 118 Q1094 58 1206 22 Q1146 190 1176 262 L1274 290 L1206 352 L1310 404 L1222 442 L1282 540 Z" fill="none" stroke="#6d28d9" stroke-width="12" opacity=".55" filter="url(#b14)"/>
+    <path d="M528 540 L588 442 L500 404 L604 352 L536 290 L634 262 Q664 190 604 22 Q716 58 786 118 L796 58 L846 106 L872 30 L905 100 L938 30 L964 106 L1014 58 L1024 118 Q1094 58 1206 22 Q1146 190 1176 262 L1274 290 L1206 352 L1310 404 L1222 442 L1282 540 Z" fill="url(#corpo)" stroke="url(#borda)" stroke-width="2" stroke-linejoin="miter"/>
+    <g class="olhos">
+      <g class="brasa" fill="#c4112f" filter="url(#b14)"><path d="M690 186 L866 268 Q806 306 748 282 Q704 256 690 186 Z"/><path d="M690 186 L866 268 Q806 306 748 282 Q704 256 690 186 Z" transform="matrix(-1 0 0 1 1810 0)"/></g>
+      <g id="o"><path d="M690 186 L866 268 Q806 306 748 282 Q704 256 690 186 Z" fill="url(#olho)"/><path d="M786 234 Q797 262 789 290 Q779 262 786 234 Z" fill="#0a0208"/></g>
+      <g transform="matrix(-1 0 0 1 1810 0)"><path d="M690 186 L866 268 Q806 306 748 282 Q704 256 690 186 Z" fill="url(#olho)"/><path d="M786 234 Q797 262 789 290 Q779 262 786 234 Z" fill="#0a0208"/></g>
+    </g>
+    <path d="M662 312 Q905 432 1148 312 C1080 535 730 535 662 312 Z" fill="#040206"/>
+    <g clip-path="url(#boca)" fill="url(#dente)"><polygon points="676.6,319.0 707.0,332.2 683.3,340.6"/><polygon points="707.0,332.2 737.5,343.5 711.7,359.5"/><polygon points="737.5,343.5 767.9,352.9 736.6,387.5"/><polygon points="767.9,352.9 798.4,360.5 771.0,393.9"/><polygon points="798.4,360.5 828.9,366.1 800.0,418.8"/><polygon points="828.9,366.1 859.3,369.9 836.5,414.5"/><polygon points="859.3,369.9 889.8,371.8 869.3,434.4"/><polygon points="889.8,371.8 920.2,371.8 905.0,421.3"/><polygon points="920.2,371.8 950.7,369.9 940.7,434.4"/><polygon points="950.7,369.9 981.1,366.1 973.5,414.5"/><polygon points="981.1,366.1 1011.6,360.5 1010.0,418.8"/><polygon points="1011.6,360.5 1042.1,352.9 1039.0,393.9"/><polygon points="1042.1,352.9 1072.5,343.5 1073.4,387.5"/><polygon points="1072.5,343.5 1103.0,332.2 1098.3,359.5"/><polygon points="1103.0,332.2 1133.4,319.0 1126.7,340.6"/><polygon points="677.6,350.5 699.2,384.7 695.8,353.1"/><polygon points="699.2,384.7 725.9,413.6 722.7,376.1"/><polygon points="725.9,413.6 756.7,437.2 752.2,395.3"/><polygon points="756.7,437.2 790.9,455.6 783.9,410.7"/><polygon points="790.9,455.6 827.5,468.7 817.3,422.2"/><polygon points="827.5,468.7 865.8,476.6 851.9,429.9"/><polygon points="865.8,476.6 905.0,479.2 887.2,433.7"/><polygon points="905.0,479.2 944.2,476.6 922.8,433.7"/><polygon points="944.2,476.6 982.5,468.7 958.1,429.9"/><polygon points="982.5,468.7 1019.1,455.6 992.7,422.2"/><polygon points="1019.1,455.6 1053.3,437.2 1026.1,410.7"/><polygon points="1053.3,437.2 1084.1,413.6 1057.8,395.3"/><polygon points="1084.1,413.6 1110.8,384.7 1087.3,376.1"/><polygon points="1110.8,384.7 1132.4,350.5 1114.2,353.1"/></g>
+    <path d="M636 292 Q650 306 662 312 Q905 432 1148 312 Q1160 306 1174 292" fill="none" stroke="#5b2a9e" stroke-width="2" opacity=".8"/>
+  </g>
+  <rect y="360" width="1280" height="160" fill="url(#chao)"/>
+  <g filter="url(#b40)" fill="#4c1d95"><ellipse class="n1" cx="380" cy="506" rx="420" ry="34" opacity=".5"/><ellipse class="n2" cx="960" cy="516" rx="420" ry="30" opacity=".55"/></g>
+  <g transform="translate(-8 26) scale(.9)"><g fill="#7c3aed" opacity=".5" filter="url(#b14)"><polygon points="84,150 146,150 224,330 330,104 236,410 206,410"/><polygon points="352,150 408,122 378,364 512,346 470,410 318,410"/></g>
+  <g fill="url(#lamina)"><polygon points="84,150 146,150 224,330 330,104 236,410 206,410"/><polygon points="352,150 408,122 378,364 512,346 470,410 318,410"/></g></g>
+</g>
+</svg>
